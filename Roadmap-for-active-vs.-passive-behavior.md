@@ -2,6 +2,12 @@
 
 Update psiexperiment to present passive stimuli needed for characterizing spectrotemporal features of auditory neurons. Updates also need to include a communication layer with OpenEphys. This communication layer must implement the OpenEPhys TCP protocol as well as any necessary timing signals (e.g., via digital outputs).
 
+# Next steps
+
+* New naturalistic sound stimuli are already normalized so that we just need to figure out the scaling factor (in V RMS, not V peak to peak) to get a X dB SPL tone and then apply that scaling factor to all stimuli. Stephen can provide code from Baphy (which require a log compression to handle click-like transients that may saturate the output of the system). Do we want to have the average overall level (across all stimuli) matched to the tone.
+
+* Have two sets of stimuli. Validation stimuli are 00 (we play on every experiment). For the non-validation stimuli, slowly work your way through the stimuli (each time you start a new experiment, even if it's in a new ferret, start at the next non-validation stimuli. We already have a strategy for how this is done in celldb for baphy. 
+
 # General notes
 
 ## OpenEPhys
