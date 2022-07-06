@@ -4,7 +4,7 @@ Update psiexperiment to present passive stimuli needed for characterizing spectr
 
 # Next steps
 
-* Baphy (use TTL to go high on beginning of trial and low on end of trial).
+* Baphy (use TTL to go high on beginning of trial and low on end of trial). How do we define start/stop of a trial as defined in the active behavior experiment? We can define trial start as the point at which we make a decision about beginning the target and then trial end is less important. Be sure to log end for good measure.
 
 * New naturalistic sound stimuli are already normalized so that we just need to figure out the scaling factor (in V RMS, not V peak to peak) to get a X dB SPL tone and then apply that scaling factor to all stimuli. Stephen can provide code from Baphy (which require a log compression to handle click-like transients that may saturate the output of the system). Do we want to have the average overall level (across all stimuli) matched to the tone.
 
